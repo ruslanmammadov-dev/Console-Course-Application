@@ -5,7 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 using DomainLayer.Common;
 
-namespace RepositoryLayer.Repositories
+namespace RepositoryLayer.Repositories.İnterfaces
 {
     public interface IRepository<T> where T : BaseEntity
     {
