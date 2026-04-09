@@ -1,0 +1,14 @@
+C:\Users\rusla\Desktop\CourseApp\ConsoleApp\bin\Debug\net8.0\ConsoleApp.exe
+C:\Users\rusla\Desktop\CourseApp\ConsoleApp\bin\Debug\net8.0\ConsoleApp.deps.json
+C:\Users\rusla\Desktop\CourseApp\ConsoleApp\bin\Debug\net8.0\ConsoleApp.runtimeconfig.json
+C:\Users\rusla\Desktop\CourseApp\ConsoleApp\bin\Debug\net8.0\ConsoleApp.dll
+C:\Users\rusla\Desktop\CourseApp\ConsoleApp\bin\Debug\net8.0\ConsoleApp.pdb
+C:\Users\rusla\Desktop\CourseApp\ConsoleApp\obj\Debug\net8.0\ConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rusla\Desktop\CourseApp\ConsoleApp\obj\Debug\net8.0\ConsoleApp.AssemblyInfoInputs.cache
+C:\Users\rusla\Desktop\CourseApp\ConsoleApp\obj\Debug\net8.0\ConsoleApp.AssemblyInfo.cs
+C:\Users\rusla\Desktop\CourseApp\ConsoleApp\obj\Debug\net8.0\ConsoleApp.csproj.CoreCompileInputs.cache
+C:\Users\rusla\Desktop\CourseApp\ConsoleApp\obj\Debug\net8.0\ConsoleApp.dll
+C:\Users\rusla\Desktop\CourseApp\ConsoleApp\obj\Debug\net8.0\refint\ConsoleApp.dll
+C:\Users\rusla\Desktop\CourseApp\ConsoleApp\obj\Debug\net8.0\ConsoleApp.pdb
+C:\Users\rusla\Desktop\CourseApp\ConsoleApp\obj\Debug\net8.0\ConsoleApp.genruntimeconfig.cache
+C:\Users\rusla\Desktop\CourseApp\ConsoleApp\obj\Debug\net8.0\ref\ConsoleApp.dll
