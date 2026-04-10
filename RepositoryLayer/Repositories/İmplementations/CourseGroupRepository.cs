@@ -22,7 +22,7 @@ namespace RepositoryLayer.Repositories.İmplementations
 
         public void Update(CourseGroup entity)
         {
-            var existGroup = GetById(entity.Id);
+            var existGroup = GetById(g => g.Id == entity.Id);
             if (existGroup != null)
             {
                 existGroup.Name = entity.Name;
@@ -33,18 +33,18 @@ namespace RepositoryLayer.Repositories.İmplementations
 
         public void Delete(int id)
         {
-            var group = GetById(id);
+            var group = GetById(g => g.Id == id);
             if (group != null) AppDbContext.Groups.Remove(group);
         }
 
-        public CourseGroup GetById(int id)
+        public CourseGroup GetById(Predicate<CourseGroup> id)
         {
-            return AppDbContext.Groups.FirstOrDefault(g => g.Id == id);
+            return id != null ? AppDbContext.Groups.Find(id) : null;
         }
 
-        public List<CourseGroup> GetAll()
+        public List<CourseGroup> GetAll(Predicate<CourseGroup> id = null)
         {
-            return AppDbContext.Groups;
+            return id != null?AppDbContext.Groups.FindAll(id): AppDbContext.Groups;
         }
     }
 }

@@ -21,7 +21,7 @@ namespace RepositoryLayer.Repositories.İmplementations
 
         public void Update(Student entity)
         {
-            var existStudent = GetById(entity.Id);
+            var existStudent = GetById(s => s.Id == entity.Id);
             if (existStudent != null)
             {
                 existStudent.Name = entity.Name;
@@ -33,18 +33,18 @@ namespace RepositoryLayer.Repositories.İmplementations
 
         public void Delete(int id)
         {
-            var student = GetById(id);
+            var student = GetById(s => s.Id == id);
             if (student != null) AppDbContext.Students.Remove(student);
         }
 
-        public Student GetById(int id)
+        public Student GetById(Predicate<Student> id)
         {
-            return AppDbContext.Students.FirstOrDefault(s => s.Id == id);
+            return id != null ? AppDbContext.Students.Find(id) : null;
         }
 
-        public List<Student> GetAll()
+        public List<Student> GetAll(Predicate<Student> id = null)
         {
-            return AppDbContext.Students;
+            return id != null ? AppDbContext.Students.FindAll(id) : AppDbContext.Students;
         }
     }
 }

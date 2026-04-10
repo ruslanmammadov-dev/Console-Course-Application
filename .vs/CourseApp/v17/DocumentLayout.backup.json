@@ -1,69 +1,69 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\rusla\\Desktop\\CourseApp\\",
+  "WorkspaceRootPath": "C:\\Users\\Classtime.PC_6_213_7\\Desktop\\Console-Course-Application\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{72479E08-83BD-448B-BDE6-A2A3DD2599D0}|ConsoleApp\\ConsoleApp.csproj|c:\\users\\rusla\\desktop\\courseapp\\consoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{72479E08-83BD-448B-BDE6-A2A3DD2599D0}|ConsoleApp\\ConsoleApp.csproj|c:\\users\\classtime.pc_6_213_7\\desktop\\console-course-application\\consoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{72479E08-83BD-448B-BDE6-A2A3DD2599D0}|ConsoleApp\\ConsoleApp.csproj|solutionrelative:consoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{02E3E74E-A68F-40A9-8A64-DFDE3EE190FF}|DomainLayer\\DomainLayer.csproj|c:\\users\\rusla\\desktop\\courseapp\\domainlayer\\entities\\coursegroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{02E3E74E-A68F-40A9-8A64-DFDE3EE190FF}|DomainLayer\\DomainLayer.csproj|solutionrelative:domainlayer\\entities\\coursegroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{67F169BD-BD8A-4C3C-8868-CB7D8509D661}|RepositoryLayer\\RepositoryLayer.csproj|c:\\users\\rusla\\desktop\\courseapp\\repositorylayer\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{67F169BD-BD8A-4C3C-8868-CB7D8509D661}|RepositoryLayer\\RepositoryLayer.csproj|solutionrelative:repositorylayer\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{67F169BD-BD8A-4C3C-8868-CB7D8509D661}|RepositoryLayer\\RepositoryLayer.csproj|c:\\users\\rusla\\desktop\\courseapp\\repositorylayer\\repositories\\\u0130mplementations\\coursegrouprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{67F169BD-BD8A-4C3C-8868-CB7D8509D661}|RepositoryLayer\\RepositoryLayer.csproj|solutionrelative:repositorylayer\\repositories\\\u0130mplementations\\coursegrouprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9B3EAAF8-F054-464D-8630-76E38E8BD5EC}|ServiceLayer\\ServiceLayer.csproj|c:\\users\\rusla\\desktop\\courseapp\\servicelayer\\services\\\u0130mplementations\\coursegroupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{9B3EAAF8-F054-464D-8630-76E38E8BD5EC}|ServiceLayer\\ServiceLayer.csproj|c:\\users\\classtime.pc_6_213_7\\desktop\\console-course-application\\servicelayer\\services\\\u0130mplementations\\coursegroupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9B3EAAF8-F054-464D-8630-76E38E8BD5EC}|ServiceLayer\\ServiceLayer.csproj|solutionrelative:servicelayer\\services\\\u0130mplementations\\coursegroupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{72479E08-83BD-448B-BDE6-A2A3DD2599D0}|ConsoleApp\\ConsoleApp.csproj|c:\\users\\rusla\\desktop\\courseapp\\consoleapp\\controllers\\coursegroupcontrroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{72479E08-83BD-448B-BDE6-A2A3DD2599D0}|ConsoleApp\\ConsoleApp.csproj|c:\\users\\classtime.pc_6_213_7\\desktop\\console-course-application\\consoleapp\\controllers\\coursegroupcontrroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{72479E08-83BD-448B-BDE6-A2A3DD2599D0}|ConsoleApp\\ConsoleApp.csproj|solutionrelative:consoleapp\\controllers\\coursegroupcontrroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{67F169BD-BD8A-4C3C-8868-CB7D8509D661}|RepositoryLayer\\RepositoryLayer.csproj|c:\\users\\rusla\\desktop\\courseapp\\repositorylayer\\repositories\\\u0130mplementations\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{67F169BD-BD8A-4C3C-8868-CB7D8509D661}|RepositoryLayer\\RepositoryLayer.csproj|solutionrelative:repositorylayer\\repositories\\\u0130mplementations\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{02E3E74E-A68F-40A9-8A64-DFDE3EE190FF}|DomainLayer\\DomainLayer.csproj|c:\\users\\rusla\\desktop\\courseapp\\domainlayer\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{02E3E74E-A68F-40A9-8A64-DFDE3EE190FF}|DomainLayer\\DomainLayer.csproj|solutionrelative:domainlayer\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{02E3E74E-A68F-40A9-8A64-DFDE3EE190FF}|DomainLayer\\DomainLayer.csproj|c:\\users\\rusla\\desktop\\courseapp\\domainlayer\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{02E3E74E-A68F-40A9-8A64-DFDE3EE190FF}|DomainLayer\\DomainLayer.csproj|solutionrelative:domainlayer\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9B3EAAF8-F054-464D-8630-76E38E8BD5EC}|ServiceLayer\\ServiceLayer.csproj|c:\\users\\rusla\\desktop\\courseapp\\servicelayer\\services\\\u0130nterfaces\\istudentservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9B3EAAF8-F054-464D-8630-76E38E8BD5EC}|ServiceLayer\\ServiceLayer.csproj|solutionrelative:servicelayer\\services\\\u0130nterfaces\\istudentservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9B3EAAF8-F054-464D-8630-76E38E8BD5EC}|ServiceLayer\\ServiceLayer.csproj|c:\\users\\rusla\\desktop\\courseapp\\servicelayer\\services\\\u0130nterfaces\\icoursegroupservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{9B3EAAF8-F054-464D-8630-76E38E8BD5EC}|ServiceLayer\\ServiceLayer.csproj|c:\\users\\classtime.pc_6_213_7\\desktop\\console-course-application\\servicelayer\\services\\\u0130nterfaces\\icoursegroupservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9B3EAAF8-F054-464D-8630-76E38E8BD5EC}|ServiceLayer\\ServiceLayer.csproj|solutionrelative:servicelayer\\services\\\u0130nterfaces\\icoursegroupservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9B3EAAF8-F054-464D-8630-76E38E8BD5EC}|ServiceLayer\\ServiceLayer.csproj|c:\\users\\rusla\\desktop\\courseapp\\servicelayer\\services\\\u0130mplementations\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{67F169BD-BD8A-4C3C-8868-CB7D8509D661}|RepositoryLayer\\RepositoryLayer.csproj|c:\\users\\classtime.pc_6_213_7\\desktop\\console-course-application\\repositorylayer\\repositories\\\u0130mplementations\\coursegrouprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67F169BD-BD8A-4C3C-8868-CB7D8509D661}|RepositoryLayer\\RepositoryLayer.csproj|solutionrelative:repositorylayer\\repositories\\\u0130mplementations\\coursegrouprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E3E74E-A68F-40A9-8A64-DFDE3EE190FF}|DomainLayer\\DomainLayer.csproj|c:\\users\\classtime.pc_6_213_7\\desktop\\console-course-application\\domainlayer\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E3E74E-A68F-40A9-8A64-DFDE3EE190FF}|DomainLayer\\DomainLayer.csproj|solutionrelative:domainlayer\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E3E74E-A68F-40A9-8A64-DFDE3EE190FF}|DomainLayer\\DomainLayer.csproj|c:\\users\\classtime.pc_6_213_7\\desktop\\console-course-application\\domainlayer\\entities\\coursegroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E3E74E-A68F-40A9-8A64-DFDE3EE190FF}|DomainLayer\\DomainLayer.csproj|solutionrelative:domainlayer\\entities\\coursegroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B3EAAF8-F054-464D-8630-76E38E8BD5EC}|ServiceLayer\\ServiceLayer.csproj|c:\\users\\classtime.pc_6_213_7\\desktop\\console-course-application\\servicelayer\\services\\\u0130mplementations\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9B3EAAF8-F054-464D-8630-76E38E8BD5EC}|ServiceLayer\\ServiceLayer.csproj|solutionrelative:servicelayer\\services\\\u0130mplementations\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{72479E08-83BD-448B-BDE6-A2A3DD2599D0}|ConsoleApp\\ConsoleApp.csproj|c:\\users\\rusla\\desktop\\courseapp\\consoleapp\\helpers\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{67F169BD-BD8A-4C3C-8868-CB7D8509D661}|RepositoryLayer\\RepositoryLayer.csproj|c:\\users\\classtime.pc_6_213_7\\desktop\\console-course-application\\repositorylayer\\repositories\\\u0130mplementations\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67F169BD-BD8A-4C3C-8868-CB7D8509D661}|RepositoryLayer\\RepositoryLayer.csproj|solutionrelative:repositorylayer\\repositories\\\u0130mplementations\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72479E08-83BD-448B-BDE6-A2A3DD2599D0}|ConsoleApp\\ConsoleApp.csproj|c:\\users\\classtime.pc_6_213_7\\desktop\\console-course-application\\consoleapp\\helpers\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{72479E08-83BD-448B-BDE6-A2A3DD2599D0}|ConsoleApp\\ConsoleApp.csproj|solutionrelative:consoleapp\\helpers\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{72479E08-83BD-448B-BDE6-A2A3DD2599D0}|ConsoleApp\\ConsoleApp.csproj|c:\\users\\rusla\\desktop\\courseapp\\consoleapp\\consoleapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{72479E08-83BD-448B-BDE6-A2A3DD2599D0}|ConsoleApp\\ConsoleApp.csproj|solutionrelative:consoleapp\\consoleapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{67F169BD-BD8A-4C3C-8868-CB7D8509D661}|RepositoryLayer\\RepositoryLayer.csproj|c:\\users\\classtime.pc_6_213_7\\desktop\\console-course-application\\repositorylayer\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67F169BD-BD8A-4C3C-8868-CB7D8509D661}|RepositoryLayer\\RepositoryLayer.csproj|solutionrelative:repositorylayer\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{67F169BD-BD8A-4C3C-8868-CB7D8509D661}|RepositoryLayer\\RepositoryLayer.csproj|c:\\users\\rusla\\desktop\\courseapp\\repositorylayer\\repositories\\\u0130nterfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{67F169BD-BD8A-4C3C-8868-CB7D8509D661}|RepositoryLayer\\RepositoryLayer.csproj|c:\\users\\classtime.pc_6_213_7\\desktop\\console-course-application\\repositorylayer\\repositories\\\u0130nterfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{67F169BD-BD8A-4C3C-8868-CB7D8509D661}|RepositoryLayer\\RepositoryLayer.csproj|solutionrelative:repositorylayer\\repositories\\\u0130nterfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{02E3E74E-A68F-40A9-8A64-DFDE3EE190FF}|DomainLayer\\DomainLayer.csproj|c:\\users\\rusla\\desktop\\courseapp\\domainlayer\\domainlayer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "AbsoluteMoniker": "D:0:0:{9B3EAAF8-F054-464D-8630-76E38E8BD5EC}|ServiceLayer\\ServiceLayer.csproj|c:\\users\\classtime.pc_6_213_7\\desktop\\console-course-application\\servicelayer\\services\\\u0130nterfaces\\istudentservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B3EAAF8-F054-464D-8630-76E38E8BD5EC}|ServiceLayer\\ServiceLayer.csproj|solutionrelative:servicelayer\\services\\\u0130nterfaces\\istudentservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E3E74E-A68F-40A9-8A64-DFDE3EE190FF}|DomainLayer\\DomainLayer.csproj|c:\\users\\classtime.pc_6_213_7\\desktop\\console-course-application\\domainlayer\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E3E74E-A68F-40A9-8A64-DFDE3EE190FF}|DomainLayer\\DomainLayer.csproj|solutionrelative:domainlayer\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72479E08-83BD-448B-BDE6-A2A3DD2599D0}|ConsoleApp\\ConsoleApp.csproj|c:\\users\\classtime.pc_6_213_7\\desktop\\console-course-application\\consoleapp\\consoleapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{72479E08-83BD-448B-BDE6-A2A3DD2599D0}|ConsoleApp\\ConsoleApp.csproj|solutionrelative:consoleapp\\consoleapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E3E74E-A68F-40A9-8A64-DFDE3EE190FF}|DomainLayer\\DomainLayer.csproj|c:\\users\\classtime.pc_6_213_7\\desktop\\console-course-application\\domainlayer\\domainlayer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{02E3E74E-A68F-40A9-8A64-DFDE3EE190FF}|DomainLayer\\DomainLayer.csproj|solutionrelative:domainlayer\\domainlayer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     }
   ],
@@ -78,24 +78,24 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 8,
               "Title": "StudentRepository.cs",
-              "DocumentMoniker": "C:\\Users\\rusla\\Desktop\\CourseApp\\RepositoryLayer\\Repositories\\\u0130mplementations\\StudentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_6_213_7\\Desktop\\Console-Course-Application\\RepositoryLayer\\Repositories\\\u0130mplementations\\StudentRepository.cs",
               "RelativeDocumentMoniker": "RepositoryLayer\\Repositories\\\u0130mplementations\\StudentRepository.cs",
-              "ToolTip": "C:\\Users\\rusla\\Desktop\\CourseApp\\RepositoryLayer\\Repositories\\\u0130mplementations\\StudentRepository.cs",
+              "ToolTip": "C:\\Users\\Classtime.PC_6_213_7\\Desktop\\Console-Course-Application\\RepositoryLayer\\Repositories\\\u0130mplementations\\StudentRepository.cs",
               "RelativeToolTip": "RepositoryLayer\\Repositories\\\u0130mplementations\\StudentRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwCMAAAAzAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-09T20:14:29.272Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 6,
               "Title": "CourseGroup.cs",
-              "DocumentMoniker": "C:\\Users\\rusla\\Desktop\\CourseApp\\DomainLayer\\Entities\\CourseGroup.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_6_213_7\\Desktop\\Console-Course-Application\\DomainLayer\\Entities\\CourseGroup.cs",
               "RelativeDocumentMoniker": "DomainLayer\\Entities\\CourseGroup.cs",
-              "ToolTip": "C:\\Users\\rusla\\Desktop\\CourseApp\\DomainLayer\\Entities\\CourseGroup.cs",
+              "ToolTip": "C:\\Users\\Classtime.PC_6_213_7\\Desktop\\Console-Course-Application\\DomainLayer\\Entities\\CourseGroup.cs",
               "RelativeToolTip": "DomainLayer\\Entities\\CourseGroup.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -104,11 +104,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 5,
               "Title": "BaseEntity.cs",
-              "DocumentMoniker": "C:\\Users\\rusla\\Desktop\\CourseApp\\DomainLayer\\Common\\BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_6_213_7\\Desktop\\Console-Course-Application\\DomainLayer\\Common\\BaseEntity.cs",
               "RelativeDocumentMoniker": "DomainLayer\\Common\\BaseEntity.cs",
-              "ToolTip": "C:\\Users\\rusla\\Desktop\\CourseApp\\DomainLayer\\Common\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\Classtime.PC_6_213_7\\Desktop\\Console-Course-Application\\DomainLayer\\Common\\BaseEntity.cs",
               "RelativeToolTip": "DomainLayer\\Common\\BaseEntity.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -119,61 +119,61 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\rusla\\Desktop\\CourseApp\\ConsoleApp\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_6_213_7\\Desktop\\Console-Course-Application\\ConsoleApp\\Program.cs",
               "RelativeDocumentMoniker": "ConsoleApp\\Program.cs",
-              "ToolTip": "C:\\Users\\rusla\\Desktop\\CourseApp\\ConsoleApp\\Program.cs",
-              "RelativeToolTip": "ConsoleApp\\Program.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAA6AAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\Classtime.PC_6_213_7\\Desktop\\Console-Course-Application\\ConsoleApp\\Program.cs*",
+              "RelativeToolTip": "ConsoleApp\\Program.cs*",
+              "ViewState": "AgIAADYAAAAAAAAAAAAowFYAAABUAgAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-09T19:30:14.432Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 2,
               "Title": "CourseGroupContrroller.cs",
-              "DocumentMoniker": "C:\\Users\\rusla\\Desktop\\CourseApp\\ConsoleApp\\Controllers\\CourseGroupContrroller.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_6_213_7\\Desktop\\Console-Course-Application\\ConsoleApp\\Controllers\\CourseGroupContrroller.cs",
               "RelativeDocumentMoniker": "ConsoleApp\\Controllers\\CourseGroupContrroller.cs",
-              "ToolTip": "C:\\Users\\rusla\\Desktop\\CourseApp\\ConsoleApp\\Controllers\\CourseGroupContrroller.cs",
+              "ToolTip": "C:\\Users\\Classtime.PC_6_213_7\\Desktop\\Console-Course-Application\\ConsoleApp\\Controllers\\CourseGroupContrroller.cs",
               "RelativeToolTip": "ConsoleApp\\Controllers\\CourseGroupContrroller.cs",
-              "ViewState": "AgIAABsAAAAAAAAAAAAowDEAAAASAAAAAAAAAA==",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwJ0AAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-09T21:37:24.871Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 1,
               "Title": "CourseGroupService.cs",
-              "DocumentMoniker": "C:\\Users\\rusla\\Desktop\\CourseApp\\ServiceLayer\\Services\\\u0130mplementations\\CourseGroupService.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_6_213_7\\Desktop\\Console-Course-Application\\ServiceLayer\\Services\\\u0130mplementations\\CourseGroupService.cs",
               "RelativeDocumentMoniker": "ServiceLayer\\Services\\\u0130mplementations\\CourseGroupService.cs",
-              "ToolTip": "C:\\Users\\rusla\\Desktop\\CourseApp\\ServiceLayer\\Services\\\u0130mplementations\\CourseGroupService.cs",
+              "ToolTip": "C:\\Users\\Classtime.PC_6_213_7\\Desktop\\Console-Course-Application\\ServiceLayer\\Services\\\u0130mplementations\\CourseGroupService.cs",
               "RelativeToolTip": "ServiceLayer\\Services\\\u0130mplementations\\CourseGroupService.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA4AAAAKAAAAAAAAAA==",
+              "ViewState": "AgIAACYAAAAAAAAAAAAIwDoAAABVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-09T20:23:32.017Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "CourseGroupRepository.cs",
-              "DocumentMoniker": "C:\\Users\\rusla\\Desktop\\CourseApp\\RepositoryLayer\\Repositories\\\u0130mplementations\\CourseGroupRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_6_213_7\\Desktop\\Console-Course-Application\\RepositoryLayer\\Repositories\\\u0130mplementations\\CourseGroupRepository.cs",
               "RelativeDocumentMoniker": "RepositoryLayer\\Repositories\\\u0130mplementations\\CourseGroupRepository.cs",
-              "ToolTip": "C:\\Users\\rusla\\Desktop\\CourseApp\\RepositoryLayer\\Repositories\\\u0130mplementations\\CourseGroupRepository.cs",
+              "ToolTip": "C:\\Users\\Classtime.PC_6_213_7\\Desktop\\Console-Course-Application\\RepositoryLayer\\Repositories\\\u0130mplementations\\CourseGroupRepository.cs",
               "RelativeToolTip": "RepositoryLayer\\Repositories\\\u0130mplementations\\CourseGroupRepository.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAACwAAAAaAAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABwAAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-09T20:13:29.33Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 10,
               "Title": "AppDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\rusla\\Desktop\\CourseApp\\RepositoryLayer\\Data\\AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_6_213_7\\Desktop\\Console-Course-Application\\RepositoryLayer\\Data\\AppDbContext.cs",
               "RelativeDocumentMoniker": "RepositoryLayer\\Data\\AppDbContext.cs",
-              "ToolTip": "C:\\Users\\rusla\\Desktop\\CourseApp\\RepositoryLayer\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Classtime.PC_6_213_7\\Desktop\\Console-Course-Application\\RepositoryLayer\\Data\\AppDbContext.cs",
               "RelativeToolTip": "RepositoryLayer\\Data\\AppDbContext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -182,24 +182,23 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 13,
               "Title": "Student.cs",
-              "DocumentMoniker": "C:\\Users\\rusla\\Desktop\\CourseApp\\DomainLayer\\Entities\\Student.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_6_213_7\\Desktop\\Console-Course-Application\\DomainLayer\\Entities\\Student.cs",
               "RelativeDocumentMoniker": "DomainLayer\\Entities\\Student.cs",
-              "ToolTip": "C:\\Users\\rusla\\Desktop\\CourseApp\\DomainLayer\\Entities\\Student.cs",
+              "ToolTip": "C:\\Users\\Classtime.PC_6_213_7\\Desktop\\Console-Course-Application\\DomainLayer\\Entities\\Student.cs",
               "RelativeToolTip": "DomainLayer\\Entities\\Student.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-09T19:37:54.507Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-09T19:37:54.507Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 12,
               "Title": "IStudentServices.cs",
-              "DocumentMoniker": "C:\\Users\\rusla\\Desktop\\CourseApp\\ServiceLayer\\Services\\\u0130nterfaces\\IStudentServices.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_6_213_7\\Desktop\\Console-Course-Application\\ServiceLayer\\Services\\\u0130nterfaces\\IStudentServices.cs",
               "RelativeDocumentMoniker": "ServiceLayer\\Services\\\u0130nterfaces\\IStudentServices.cs",
-              "ToolTip": "C:\\Users\\rusla\\Desktop\\CourseApp\\ServiceLayer\\Services\\\u0130nterfaces\\IStudentServices.cs",
+              "ToolTip": "C:\\Users\\Classtime.PC_6_213_7\\Desktop\\Console-Course-Application\\ServiceLayer\\Services\\\u0130nterfaces\\IStudentServices.cs",
               "RelativeToolTip": "ServiceLayer\\Services\\\u0130nterfaces\\IStudentServices.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -208,65 +207,64 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 3,
               "Title": "ICourseGroupServices.cs",
-              "DocumentMoniker": "C:\\Users\\rusla\\Desktop\\CourseApp\\ServiceLayer\\Services\\\u0130nterfaces\\ICourseGroupServices.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_6_213_7\\Desktop\\Console-Course-Application\\ServiceLayer\\Services\\\u0130nterfaces\\ICourseGroupServices.cs",
               "RelativeDocumentMoniker": "ServiceLayer\\Services\\\u0130nterfaces\\ICourseGroupServices.cs",
-              "ToolTip": "C:\\Users\\rusla\\Desktop\\CourseApp\\ServiceLayer\\Services\\\u0130nterfaces\\ICourseGroupServices.cs",
+              "ToolTip": "C:\\Users\\Classtime.PC_6_213_7\\Desktop\\Console-Course-Application\\ServiceLayer\\Services\\\u0130nterfaces\\ICourseGroupServices.cs",
               "RelativeToolTip": "ServiceLayer\\Services\\\u0130nterfaces\\ICourseGroupServices.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAcAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-09T20:30:07.531Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 7,
               "Title": "StudentService.cs",
-              "DocumentMoniker": "C:\\Users\\rusla\\Desktop\\CourseApp\\ServiceLayer\\Services\\\u0130mplementations\\StudentService.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_6_213_7\\Desktop\\Console-Course-Application\\ServiceLayer\\Services\\\u0130mplementations\\StudentService.cs",
               "RelativeDocumentMoniker": "ServiceLayer\\Services\\\u0130mplementations\\StudentService.cs",
-              "ToolTip": "C:\\Users\\rusla\\Desktop\\CourseApp\\ServiceLayer\\Services\\\u0130mplementations\\StudentService.cs",
+              "ToolTip": "C:\\Users\\Classtime.PC_6_213_7\\Desktop\\Console-Course-Application\\ServiceLayer\\Services\\\u0130mplementations\\StudentService.cs",
               "RelativeToolTip": "ServiceLayer\\Services\\\u0130mplementations\\StudentService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAKAAAAAAAAAA==",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowAoAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-09T20:23:44.756Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 9,
               "Title": "Helper.cs",
-              "DocumentMoniker": "C:\\Users\\rusla\\Desktop\\CourseApp\\ConsoleApp\\Helpers\\Helper.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_6_213_7\\Desktop\\Console-Course-Application\\ConsoleApp\\Helpers\\Helper.cs",
               "RelativeDocumentMoniker": "ConsoleApp\\Helpers\\Helper.cs",
-              "ToolTip": "C:\\Users\\rusla\\Desktop\\CourseApp\\ConsoleApp\\Helpers\\Helper.cs",
+              "ToolTip": "C:\\Users\\Classtime.PC_6_213_7\\Desktop\\Console-Course-Application\\ConsoleApp\\Helpers\\Helper.cs",
               "RelativeToolTip": "ConsoleApp\\Helpers\\Helper.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAA1wCQAAAAvAAAAAAAAAA==",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAswBsAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-09T19:36:43.797Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "ConsoleApp",
-              "DocumentMoniker": "C:\\Users\\rusla\\Desktop\\CourseApp\\ConsoleApp\\ConsoleApp.csproj",
+              "DocumentIndex": 14,
+              "Title": "ConsoleApp.csproj",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_6_213_7\\Desktop\\Console-Course-Application\\ConsoleApp\\ConsoleApp.csproj",
               "RelativeDocumentMoniker": "ConsoleApp\\ConsoleApp.csproj",
-              "ToolTip": "C:\\Users\\rusla\\Desktop\\CourseApp\\ConsoleApp\\ConsoleApp.csproj",
+              "ToolTip": "C:\\Users\\Classtime.PC_6_213_7\\Desktop\\Console-Course-Application\\ConsoleApp\\ConsoleApp.csproj",
               "RelativeToolTip": "ConsoleApp\\ConsoleApp.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-04-09T21:32:30.429Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-09T21:32:30.429Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 11,
               "Title": "IRepository.cs",
-              "DocumentMoniker": "C:\\Users\\rusla\\Desktop\\CourseApp\\RepositoryLayer\\Repositories\\\u0130nterfaces\\IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_6_213_7\\Desktop\\Console-Course-Application\\RepositoryLayer\\Repositories\\\u0130nterfaces\\IRepository.cs",
               "RelativeDocumentMoniker": "RepositoryLayer\\Repositories\\\u0130nterfaces\\IRepository.cs",
-              "ToolTip": "C:\\Users\\rusla\\Desktop\\CourseApp\\RepositoryLayer\\Repositories\\\u0130nterfaces\\IRepository.cs",
+              "ToolTip": "C:\\Users\\Classtime.PC_6_213_7\\Desktop\\Console-Course-Application\\RepositoryLayer\\Repositories\\\u0130nterfaces\\IRepository.cs",
               "RelativeToolTip": "RepositoryLayer\\Repositories\\\u0130nterfaces\\IRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-09T19:53:09.703Z",
               "EditorCaption": ""
@@ -275,14 +273,13 @@
               "$type": "Document",
               "DocumentIndex": 15,
               "Title": "DomainLayer.csproj",
-              "DocumentMoniker": "C:\\Users\\rusla\\Desktop\\CourseApp\\DomainLayer\\DomainLayer.csproj",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_6_213_7\\Desktop\\Console-Course-Application\\DomainLayer\\DomainLayer.csproj",
               "RelativeDocumentMoniker": "DomainLayer\\DomainLayer.csproj",
-              "ToolTip": "C:\\Users\\rusla\\Desktop\\CourseApp\\DomainLayer\\DomainLayer.csproj",
+              "ToolTip": "C:\\Users\\Classtime.PC_6_213_7\\Desktop\\Console-Course-Application\\DomainLayer\\DomainLayer.csproj",
               "RelativeToolTip": "DomainLayer\\DomainLayer.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-04-09T19:37:28.311Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-09T19:37:28.311Z"
             }
           ]
         }

@@ -17,7 +17,7 @@ namespace ConsoleApp
 
             while (true)
             {
-                Console.WriteLine("\n--- Əsas Menyu ---");
+                Helper.WriteHeader("Qrup Menyusu");
                 Console.WriteLine("1. Qrup Əməliyyatları");
                 Console.WriteLine("2. Tələbə Əməliyyatları");
                 Console.WriteLine("0. Proqramdan Çıx");
@@ -45,14 +45,18 @@ namespace ConsoleApp
 
         static void ShowGroupMenu(CourseGroupController controller)
         {
+            Console.Clear();
             while (true)
             {
+                Helper.WriteHeader("\n ___                                        _____               \n(  _`\\                                     (  _  )              \n| ( (_)   _    _   _  _ __   ___    __     | (_) | _ _    _ _   \n| |  _  /\'_`\\ ( ) ( )( \'__)/\',__) /\'__`\\   |  _  |( \'_`\\ ( \'_`\\ \n| (_( )( (_) )| (_) || |   \\__, \\(  ___/   | | | || (_) )| (_) )\n(____/\'`\\___/\'`\\___/\'(_)   (____/`\\____)   (_) (_)| ,__/\'| ,__/\'\n                                                  | |    | |    \n                                                  (_)    (_)    ");
+
                 Helper.WriteHeader("Qrup Menyusu");
                 Console.WriteLine("1. Yeni Qrup Yarat");
                 Console.WriteLine("2. Qrupları Listələ");
                 Console.WriteLine("3. Qrupu Yenilə");
                 Console.WriteLine("4. Qrupu Sil");
                 Console.WriteLine("5. ID-yə görə axtarış");
+                Console.WriteLine("6. Ada görə axtarış");
                 Console.WriteLine("0. Əsas Menyuya Qayıt");
 
                 Helper.WriteInfo("\nSeçiminizi edin: ");
@@ -64,9 +68,23 @@ namespace ConsoleApp
                         controller.Create();
                         break;
                     case "2":
-                        // controller.GetAll(); // Bu metodları Controller-də yazdıqca bura əlavə et
+                        controller.GetAll();
+                        break;
+                    case "3":
+                        controller.Update();
+                        break;
+                    case "4":
+                        controller.Delete();
+                        break;
+                    case "5":
+                        controller.GetById();
+                        break;
+                    case "6":
+                        controller.SearchByName();
                         break;
                     case "0":
+                        Console.Clear();
+                        Helper.WriteHeader("\n ___                                        _____               \n(  _`\\                                     (  _  )              \n| ( (_)   _    _   _  _ __   ___    __     | (_) | _ _    _ _   \n| |  _  /\'_`\\ ( ) ( )( \'__)/\',__) /\'__`\\   |  _  |( \'_`\\ ( \'_`\\ \n| (_( )( (_) )| (_) || |   \\__, \\(  ___/   | | | || (_) )| (_) )\n(____/\'`\\___/\'`\\___/\'(_)   (____/`\\____)   (_) (_)| ,__/\'| ,__/\'\n                                                  | |    | |    \n                                                  (_)    (_)    ");
                         return;
                     default:
                         Helper.WriteError("Yanlış seçim!");

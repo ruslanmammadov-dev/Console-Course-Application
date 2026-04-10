@@ -31,37 +31,50 @@ namespace ServiceLayer.Services.İmplementations
 
         public void Delete(int id)
         {
-            throw new NotImplementedException();
+            _groupRepo.Delete(id);  
         }
 
         public List<CourseGroup> GetAll()
         {
-            throw new NotImplementedException();
+            return _groupRepo.GetAll();
         }
 
         public List<CourseGroup> GetAllByRoom(string room)
         {
-            throw new NotImplementedException();
+            return _groupRepo.GetAll(g => g.Room.ToLower() == room.ToLower());
         }
 
         public List<CourseGroup> GetAllByTeacher(string teacher)
         {
-            throw new NotImplementedException();
+            return _groupRepo.GetAll(g => g.Teacher.ToLower() == teacher.ToLower());
         }
 
         public CourseGroup GetById(int id)
         {
-            throw new NotImplementedException();
+            return _groupRepo.GetById(g => g.Id == id);
         }
 
         public List<CourseGroup> SearchByName(string name)
         {
-            throw new NotImplementedException();
+            return _groupRepo.GetAll(g => g.Name.ToLower() == name.ToLower().Trim());
         }
 
         public CourseGroup Update(int id, CourseGroup group)
         {
-            throw new NotImplementedException();
+            var existGroup = _groupRepo.GetById(g => g.Id == id);
+
+            if (existGroup == null)
+            {
+                return null;
+            }
+
+            existGroup.Name = group.Name;
+            existGroup.Teacher = group.Teacher;
+            existGroup.Room = group.Room;
+
+            _groupRepo.Update(existGroup);
+
+            return existGroup;
         }
     }
 }
