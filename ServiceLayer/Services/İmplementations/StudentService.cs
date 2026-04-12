@@ -1,53 +1,63 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using DomainLayer.Entities;
+﻿using DomainLayer.Entities;
+using RepositoryLayer.Repositories.İmplementations;
 using ServiceLayer.Services.İnterfaces;
+using System;
+using System.Collections.Generic;
 
 namespace ServiceLayer.Services.İmplementations
 {
     public class StudentService : IStudentServices
     {
+        private readonly StudentRepository _studentRepo;
+
+        public StudentService()
+        {
+            _studentRepo = new StudentRepository();
+        }
+
         public Student Create(Student student)
         {
-            throw new NotImplementedException();
+            _studentRepo.Add(student);
+            return student;
         }
 
         public void Delete(int id)
         {
-            throw new NotImplementedException();
+            _studentRepo.Delete(id);
         }
 
         public List<Student> GetAll()
         {
-            throw new NotImplementedException();
+            return _studentRepo.GetAll();
         }
 
         public List<Student> GetAllByAge(int age)
         {
-            throw new NotImplementedException();
+            return _studentRepo.GetAll(s => s.Age == age);
         }
 
         public List<Student> GetAllByGroupId(int groupId)
         {
-            throw new NotImplementedException();
+            return _studentRepo.GetAll(s => s.GroupId == groupId);
         }
 
         public Student GetById(int id)
         {
-            throw new NotImplementedException();
+            return _studentRepo.GetById(s => s.Id == id);
         }
 
         public List<Student> SearchByNameOrSurname(string searchText)
         {
-            throw new NotImplementedException();
+            return _studentRepo.GetAll(s =>
+                s.Name.ToLower().Contains(searchText.ToLower()) ||
+                s.Surname.ToLower().Contains(searchText.ToLower()));
         }
 
         public Student Update(int id, Student student)
         {
-            throw new NotImplementedException();
+            student.Id = id;
+            _studentRepo.Update(student);
+            return student;
         }
     }
 }

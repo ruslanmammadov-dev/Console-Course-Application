@@ -23,7 +23,7 @@ namespace ConsoleApp.Controllers
         public void Create()
         {
             Console.Clear();
-            Helper.WriteHeader("\n ___                                        _____               \n(  _`\\                                     (  _  )              \n| ( (_)   _    _   _  _ __   ___    __     | (_) | _ _    _ _   \n| |  _  /\'_`\\ ( ) ( )( \'__)/\',__) /\'__`\\   |  _  |( \'_`\\ ( \'_`\\ \n| (_( )( (_) )| (_) || |   \\__, \\(  ___/   | | | || (_) )| (_) )\n(____/\'`\\___/\'`\\___/\'(_)   (____/`\\____)   (_) (_)| ,__/\'| ,__/\'\n                                                  | |    | |    \n                                                  (_)    (_)    ");
+            Helper.WriteHeader("\n ___                                        _____                \n(  _`\\                                     (  _  )               \n| ( (_)   _    _   _  _ __   ___    __      | (_) | _ _    _ _   \n| |  _  /'_`\\ ( ) ( )( '__)/',__) /'__`\\   |  _  |( '_`\\ ( '_`\\ \n| (_( )( (_) )| (_) || |   \\__, \\(  ___/   | | | || (_) )| (_) )\n(____/'`\\___/'`\\___/'(_)   (____/`\\____)   (_) (_)| ,__/'| ,__/'\n                                                  | |     | |    \n                                                  (_)     (_)    ");
 
             Helper.WriteHeader("Yeni Qrup Yarat");
 
@@ -31,7 +31,7 @@ namespace ConsoleApp.Controllers
             string name = Console.ReadLine();
             if (string.IsNullOrWhiteSpace(name))
             {
-                Helper.WriteError("Xəta: Qrup adı boş və ya ancaq boşluqdan ibarət ola bilməz!");
+                Helper.WriteError("Xəta: Qrup adı boş ola bilməz!");
                 goto EnterGroupName;
             }
 
@@ -42,6 +42,11 @@ namespace ConsoleApp.Controllers
                 Helper.WriteError("Xəta: Müəllim adı boş ola bilməz!");
                 goto EnterTeacherName;
             }
+            if (teacher.Any(char.IsDigit))
+            {
+                Helper.WriteError("Xəta: Müəllim adında rəqəm ola bilməz!");
+                goto EnterTeacherName;
+            }
 
         EnterRoom: Helper.WriteInfo("Otaq nömrəsini daxil edin: ");
             string roomInput = Console.ReadLine();
@@ -50,207 +55,21 @@ namespace ConsoleApp.Controllers
                 Helper.WriteError("Xəta: Otaq nömrəsi boş ola bilməz!");
                 goto EnterRoom;
             }
-
-            if (!int.TryParse(roomInput, out _)) 
+            if (!int.TryParse(roomInput, out _))
             {
                 Helper.WriteError("Xəta: Otaq nömrəsi yalnız rəqəmlərdən ibarət olmalıdır!");
                 goto EnterRoom;
             }
 
             CourseGroup newGroup = new CourseGroup { Name = name.Trim(), Teacher = teacher.Trim(), Room = roomInput.Trim() };
-
             CourseGroup createdGroup = _groupService.Create(newGroup);
 
             if (createdGroup != null)
-            {
-                Helper.WriteSuccess($"Qrup uğurla yaradıldı! [ ID: {createdGroup.Id} | Name: {createdGroup.Name} | Teacher: {createdGroup.Teacher} | Room: {createdGroup.Room}]");
-            }
+                Helper.WriteSuccess($"Qrup uğurla yaradıldı! [ ID: {createdGroup.Id} | Ad: {createdGroup.Name} ]");
             else
-            {
                 Helper.WriteError("Xəta: Qrup yaradılarkən problem baş verdi.");
-            }
 
             Console.WriteLine("\nDavam etmək üçün hər hansı bir düyməyə basın...");
-            Console.ReadKey();
-            Console.Clear();
-        }
-
-        public void GetById()
-        {
-            Console.Clear();
-            Helper.WriteHeader("\n ___                                        _____               \n(  _`\\                                     (  _  )              \n| ( (_)   _    _   _  _ __   ___    __     | (_) | _ _    _ _   \n| |  _  /\'_`\\ ( ) ( )( \'__)/\',__) /\'__`\\   |  _  |( \'_`\\ ( \'_`\\ \n| (_( )( (_) )| (_) || |   \\__, \\(  ___/   | | | || (_) )| (_) )\n(____/\'`\\___/\'`\\___/\'(_)   (____/`\\____)   (_) (_)| ,__/\'| ,__/\'\n                                                  | |    | |    \n                                                  (_)    (_)    ");
-
-            Helper.WriteHeader("Qrupları Listələ");
-
-            EnterId : Helper.WriteInfo("Qrupun id-ni daxil edin: ");
-            string groupId = Console.ReadLine();
-
-            int id;
-
-            bool isGroupId = int.TryParse(groupId, out id);
-
-            if (string.IsNullOrWhiteSpace(groupId))
-            {
-                Helper.WriteError("Qrup id-si boş ola bilməz!");
-                goto EnterId;
-            }
-            if (isGroupId) 
-            {
-                CourseGroup group = _groupService.GetById(id);
-
-                if (group != null) 
-                {
-                    Helper.WriteSuccess($"[ ID: {group.Id} | Name: {group.Name} | Teacher: {group.Teacher} | Room: {group.Room}]");
-
-                    Console.WriteLine("Davam etmək üçün hər hansı bir düyməyə basın...");
-                    Console.ReadKey();
-                    Console.Clear();
-                }
-                else
-                {
-                    Helper.WriteError("Qrup tapılmadı!");
-
-                    Console.WriteLine("Davam etmək üçün hər hansı bir düyməyə basın...");
-                    Console.ReadKey();
-                    Console.Clear();
-                }
-            }
-        }
-
-        public void Delete()
-        {
-            Console.Clear();
-            Helper.WriteHeader("\n ___                                        _____               \n(  _`\\                                     (  _  )              \n| ( (_)   _    _   _  _ __   ___    __     | (_) | _ _    _ _   \n| |  _  /\'_`\\ ( ) ( )( \'__)/\',__) /\'__`\\   |  _  |( \'_`\\ ( \'_`\\ \n| (_( )( (_) )| (_) || |   \\__, \\(  ___/   | | | || (_) )| (_) )\n(____/\'`\\___/\'`\\___/\'(_)   (____/`\\____)   (_) (_)| ,__/\'| ,__/\'\n                                                  | |    | |    \n                                                  (_)    (_)    ");
-
-            Helper.WriteHeader("Qrup Sil");
-
-            EnterId: Helper.WriteInfo("Silmək istədiyiniz qrupun ID-sini daxil edin: ");
-            string input = Console.ReadLine();
-
-            if (string.IsNullOrWhiteSpace(input))
-            {
-                Helper.WriteError("Xəta: ID sahəsi boş buraxıla bilməz!");
-                goto EnterId;
-            }
-
-            if (!int.TryParse(input, out int id))
-            {
-                Helper.WriteError("Xəta: Daxil etdiyiniz '" + input + "' rəqəm deyil. ID yalnız rəqəmlərdən ibarət olmalıdır!");
-                goto EnterId;
-            }
-
-            var group = _groupService.GetById(id);
-            if (group == null)
-            {
-                Helper.WriteError($"Xəta: {id} nömrəli qrup sistemdə tapılmadı!");
-            }
-            else
-            {
-                _groupService.Delete(id);
-                Helper.WriteSuccess($"Uğurlu: {group.Name} qrupu sistemdən silindi.");
-            }
-
-            Helper.WriteInfo("\nDavam etmək üçün düyməyə basın...");
-            Console.ReadKey();
-            Console.Clear();
-        }
-
-        public void SearchByName()
-        {
-            Console.Clear();
-            Helper.WriteHeader("\n ___                                        _____               \n(  _`\\                                     (  _  )              \n| ( (_)   _    _   _  _ __   ___    __     | (_) | _ _    _ _   \n| |  _  /\'_`\\ ( ) ( )( \'__)/\',__) /\'__`\\   |  _  |( \'_`\\ ( \'_`\\ \n| (_( )( (_) )| (_) || |   \\__, \\(  ___/   | | | || (_) )| (_) )\n(____/\'`\\___/\'`\\___/\'(_)   (____/`\\____)   (_) (_)| ,__/\'| ,__/\'\n                                                  | |    | |    \n                                                  (_)    (_)    ");
-
-            Helper.WriteHeader("Ada görə axtarış");
-
-            EnterName: Helper.WriteInfo("Axtarılacaq adı daxil edin: ");
-            string search = Console.ReadLine();
-
-            if (string.IsNullOrWhiteSpace(search))
-            {
-                Helper.WriteError("Axtarış mətni boş ola bilməz!");
-                goto EnterName;
-            }
-
-            var results = _groupService.SearchByName(search);
-            if (results.Count == 0)
-            {
-                Helper.WriteError("Uyğun nəticə tapılmadı.");
-            }
-            else
-            {
-                results.ForEach(g => Helper.WriteSuccess($"ID: {g.Id} | Ad: {g.Name}"));
-            }
-
-            Console.ReadKey();
-            Console.Clear();
-        }
-
-        public void GetAllByRoom()
-        {
-            Console.Clear();
-            Helper.WriteHeader("\n ___                                        _____               \n(  _`\\                                     (  _  )              \n| ( (_)   _    _   _  _ __   ___    __     | (_) | _ _    _ _   \n| |  _  /\'_`\\ ( ) ( )( \'__)/\',__) /\'__`\\   |  _  |( \'_`\\ ( \'_`\\ \n| (_( )( (_) )| (_) || |   \\__, \\(  ___/   | | | || (_) )| (_) )\n(____/\'`\\___/\'`\\___/\'(_)   (____/`\\____)   (_) (_)| ,__/\'| ,__/\'\n                                                  | |    | |    \n                                                  (_)    (_)    ");
-
-            Helper.WriteHeader("Otağa Görə Qrupları Filtrlə");
-
-            EnterRoom: Helper.WriteInfo("Otaq nömrəsini daxil edin: ");
-            string room = Console.ReadLine();
-
-            if (string.IsNullOrWhiteSpace(room))
-            {
-                Helper.WriteError("Otaq nömrəsi boş ola bilməz!");
-                goto EnterRoom;
-            }
-
-            var groups = _groupService.GetAllByRoom(room);
-
-            if (groups.Count == 0)
-            {
-                Helper.WriteError($"'{room}' otağında heç bir qrup tapılmadı.");
-            }
-            else
-            {
-                foreach (var item in groups)
-                {
-                    Helper.WriteSuccess($"[ ID: {item.Id} | Ad: {item.Name} | Müəllim: {item.Teacher} | Otaq: {item.Room} ]");
-                }
-            }
-
-            Helper.WriteInfo("\nDavam etmək üçün hər hansı bir düyməyə basın...");
-            Console.ReadKey();
-            Console.Clear();
-        }
-
-        public void GetAllByTeacher()
-        {
-            Console.Clear();
-            Helper.WriteHeader("\n ___                                        _____               \n(  _`\\                                     (  _  )              \n| ( (_)   _    _   _  _ __   ___    __     | (_) | _ _    _ _   \n| |  _  /\'_`\\ ( ) ( )( \'__)/\',__) /\'__`\\   |  _  |( \'_`\\ ( \'_`\\ \n| (_( )( (_) )| (_) || |   \\__, \\(  ___/   | | | || (_) )| (_) )\n(____/\'`\\___/\'`\\___/\'(_)   (____/`\\____)   (_) (_)| ,__/\'| ,__/\'\n                                                  | |    | |    \n                                                  (_)    (_)    ");
-
-            Helper.WriteHeader("Müəllimə Görə Qrupları Filtrlə");
-
-            EnterTeacher: Helper.WriteInfo("Müəllim adını daxil edin: ");
-            string teacher = Console.ReadLine();
-
-            if (string.IsNullOrWhiteSpace(teacher))
-            {
-                Helper.WriteError("Müəllim adı boş ola bilməz!");
-                goto EnterTeacher;
-            }
-
-            var groups = _groupService.GetAllByTeacher(teacher);
-
-            if (groups.Count == 0)
-            {
-                Helper.WriteError($"'{teacher}' adlı müəllimin heç bir qrupu yoxdur.");
-            }
-            else
-            {
-                foreach (var item in groups)
-                {
-                    Helper.WriteSuccess($"[ ID: {item.Id} | Ad: {item.Name} | Müəllim: {item.Teacher} | Otaq: {item.Room} ]");
-                }
-            }
-
-            Helper.WriteInfo("\nDavam etmək üçün hər hansı bir düyməyə basın...");
             Console.ReadKey();
             Console.Clear();
         }
@@ -258,12 +77,11 @@ namespace ConsoleApp.Controllers
         public void GetAll()
         {
             Console.Clear();
-            Helper.WriteHeader("\n ___                                        _____               \n(  _`\\                                     (  _  )              \n| ( (_)   _    _   _  _ __   ___    __     | (_) | _ _    _ _   \n| |  _  /\'_`\\ ( ) ( )( \'__)/\',__) /\'__`\\   |  _  |( \'_`\\ ( \'_`\\ \n| (_( )( (_) )| (_) || |   \\__, \\(  ___/   | | | || (_) )| (_) )\n(____/\'`\\___/\'`\\___/\'(_)   (____/`\\____)   (_) (_)| ,__/\'| ,__/\'\n                                                  | |    | |    \n                                                  (_)    (_)    ");
+            Helper.WriteHeader("\n ___                                        _____                \n(  _`\\                                     (  _  )               \n| ( (_)   _    _   _  _ __   ___    __      | (_) | _ _    _ _   \n| |  _  /'_`\\ ( ) ( )( '__)/',__) /'__`\\   |  _  |( '_`\\ ( '_`\\ \n| (_( )( (_) )| (_) || |   \\__, \\(  ___/   | | | || (_) )| (_) )\n(____/'`\\___/'`\\___/'(_)   (____/`\\____)   (_) (_)| ,__/'| ,__/'\n                                                  | |     | |    \n                                                  (_)     (_)    ");
 
             Helper.WriteHeader("Bütün Qrupların Siyahısı");
 
             var groups = _groupService.GetAll();
-
             if (groups.Count == 0)
             {
                 Helper.WriteError("Sistemdə hər hansı bir qrup mövcud deyil.");
@@ -281,14 +99,38 @@ namespace ConsoleApp.Controllers
             Console.Clear();
         }
 
+        public void GetById()
+        {
+            Console.Clear();
+            Helper.WriteHeader("\n ___                                        _____                \n(  _`\\                                     (  _  )               \n| ( (_)   _    _   _  _ __   ___    __      | (_) | _ _    _ _   \n| |  _  /'_`\\ ( ) ( )( '__)/',__) /'__`\\   |  _  |( '_`\\ ( '_`\\ \n| (_( )( (_) )| (_) || |   \\__, \\(  ___/   | | | || (_) )| (_) )\n(____/'`\\___/'`\\___/'(_)   (____/`\\____)   (_) (_)| ,__/'| ,__/'\n                                                  | |     | |    \n                                                  (_)     (_)    ");
+
+            Helper.WriteHeader("ID-yə görə Qrup Axtar");
+
+        EnterId: Helper.WriteInfo("Qrupun ID-sini daxil edin: ");
+            if (!int.TryParse(Console.ReadLine(), out int id))
+            {
+                Helper.WriteError("Xəta: ID rəqəm olmalıdır!");
+                goto EnterId;
+            }
+
+            var group = _groupService.GetById(id);
+            if (group != null)
+                Helper.WriteSuccess($"[ ID: {group.Id} | Ad: {group.Name} | Müəllim: {group.Teacher} | Otaq: {group.Room} ]");
+            else
+                Helper.WriteError("Qrup tapılmadı!");
+
+            Console.ReadKey();
+            Console.Clear();
+        }
+
         public void Update()
         {
             Console.Clear();
-            Helper.WriteHeader("\n ___                                        _____               \n(  _`\\                                     (  _  )              \n| ( (_)   _    _   _  _ __   ___    __     | (_) | _ _    _ _   \n| |  _  /\'_`\\ ( ) ( )( \'__)/\',__) /\'__`\\   |  _  |( \'_`\\ ( \'_`\\ \n| (_( )( (_) )| (_) || |   \\__, \\(  ___/   | | | || (_) )| (_) )\n(____/\'`\\___/\'`\\___/\'(_)   (____/`\\____)   (_) (_)| ,__/\'| ,__/\'\n                                                  | |    | |    \n                                                  (_)    (_)    ");
+            Helper.WriteHeader("\n ___                                        _____                \n(  _`\\                                     (  _  )               \n| ( (_)   _    _   _  _ __   ___    __      | (_) | _ _    _ _   \n| |  _  /'_`\\ ( ) ( )( '__)/',__) /'__`\\   |  _  |( '_`\\ ( '_`\\ \n| (_( )( (_) )| (_) || |   \\__, \\(  ___/   | | | || (_) )| (_) )\n(____/'`\\___/'`\\___/'(_)   (____/`\\____)   (_) (_)| ,__/'| ,__/'\n                                                  | |     | |    \n                                                  (_)     (_)    ");
 
             Helper.WriteHeader("Qrup Məlumatlarını Yenilə");
 
-            EnterId: Helper.WriteInfo("Yenilənəcək qrupun ID-sini daxil edin: ");
+        EnterId: Helper.WriteInfo("Yenilənəcək qrupun ID-sini daxil edin: ");
             if (!int.TryParse(Console.ReadLine(), out int id))
             {
                 Helper.WriteError("Xəta: ID rəqəm olmalıdır!");
@@ -305,31 +147,121 @@ namespace ConsoleApp.Controllers
                 Helper.WriteInfo($"Yeni ad (Köhnə: {existGroup.Name}): ");
                 string name = Console.ReadLine();
 
-                Helper.WriteInfo($"Yeni müəllim (Köhnə: {existGroup.Teacher}): ");
+            EnterNewTeacher: Helper.WriteInfo($"Yeni müəllim (Köhnə: {existGroup.Teacher}): ");
                 string teacher = Console.ReadLine();
+                if (!string.IsNullOrWhiteSpace(teacher) && teacher.Any(char.IsDigit))
+                {
+                    Helper.WriteError("Xəta: Müəllim adında rəqəm ola bilməz!");
+                    goto EnterNewTeacher;
+                }
 
-                Helper.WriteInfo($"Yeni otaq (Köhnə: {existGroup.Room}): ");
+            EnterNewRoom: Helper.WriteInfo($"Yeni otaq (Köhnə: {existGroup.Room}): ");
                 string room = Console.ReadLine();
+                if (!string.IsNullOrWhiteSpace(room) && !int.TryParse(room, out _))
+                {
+                    Helper.WriteError("Xəta: Otaq yalnız rəqəm olmalıdır!");
+                    goto EnterNewRoom;
+                }
 
                 CourseGroup updatedData = new CourseGroup
                 {
-                    Name = string.IsNullOrWhiteSpace(name) ? existGroup.Name : name,
-                    Teacher = string.IsNullOrWhiteSpace(teacher) ? existGroup.Teacher : teacher,
-                    Room = string.IsNullOrWhiteSpace(room) ? existGroup.Room : room
+                    Name = string.IsNullOrWhiteSpace(name) ? existGroup.Name : name.Trim(),
+                    Teacher = string.IsNullOrWhiteSpace(teacher) ? existGroup.Teacher : teacher.Trim(),
+                    Room = string.IsNullOrWhiteSpace(room) ? existGroup.Room : room.Trim()
                 };
 
                 _groupService.Update(id, updatedData);
-                Helper.WriteSuccess("Məlumatlar yeniləndi!");
+                Helper.WriteSuccess("Məlumatlar uğurla yeniləndi!");
             }
 
             Console.ReadKey();
             Console.Clear();
         }
 
+        public void Delete()
+        {
+            Console.Clear();
+            Helper.WriteHeader("\n ___                                        _____                \n(  _`\\                                     (  _  )               \n| ( (_)   _    _   _  _ __   ___    __      | (_) | _ _    _ _   \n| |  _  /'_`\\ ( ) ( )( '__)/',__) /'__`\\   |  _  |( '_`\\ ( '_`\\ \n| (_( )( (_) )| (_) || |   \\__, \\(  ___/   | | | || (_) )| (_) )\n(____/'`\\___/'`\\___/'(_)   (____/`\\____)   (_) (_)| ,__/'| ,__/'\n                                                  | |     | |    \n                                                  (_)     (_)    ");
 
+            Helper.WriteHeader("Qrup Sil");
 
+        EnterId: Helper.WriteInfo("Silmək istədiyiniz qrupun ID-sini daxil edin: ");
+            if (!int.TryParse(Console.ReadLine(), out int id))
+            {
+                Helper.WriteError("Xəta: ID rəqəm olmalıdır!");
+                goto EnterId;
+            }
 
+            var group = _groupService.GetById(id);
+            if (group == null)
+            {
+                Helper.WriteError("Qrup tapılmadı!");
+            }
+            else
+            {
+                _groupService.Delete(id);
+                Helper.WriteSuccess($"Uğurlu: {group.Name} qrupu silindi.");
+            }
 
+            Console.ReadKey();
+            Console.Clear();
+        }
 
+        public void SearchByName()
+        {
+            Console.Clear();
+            Helper.WriteHeader("Ada görə axtarış");
+            Helper.WriteInfo("Axtarılacaq adı daxil edin: ");
+            string search = Console.ReadLine();
+
+            if (string.IsNullOrWhiteSpace(search))
+            {
+                Helper.WriteError("Axtarış mətni boş ola bilməz!");
+                return;
+            }
+
+            var results = _groupService.SearchByName(search);
+            if (results.Count == 0)
+                Helper.WriteError("Uyğun nəticə tapılmadı.");
+            else
+                results.ForEach(g => Helper.WriteSuccess($"ID: {g.Id} | Ad: {g.Name}"));
+
+            Console.ReadKey();
+            Console.Clear();
+        }
+
+        public void GetAllByRoom()
+        {
+            Console.Clear();
+            Helper.WriteHeader("Otağa Görə Filtrlə");
+            Helper.WriteInfo("Otaq nömrəsini daxil edin: ");
+            string room = Console.ReadLine();
+
+            var groups = _groupService.GetAllByRoom(room);
+            if (groups.Count == 0)
+                Helper.WriteError($"'{room}' otağında qrup yoxdur.");
+            else
+                groups.ForEach(i => Helper.WriteSuccess($"ID: {i.Id} | Ad: {i.Name} | Otaq: {i.Room}"));
+
+            Console.ReadKey();
+            Console.Clear();
+        }
+
+        public void GetAllByTeacher()
+        {
+            Console.Clear();
+            Helper.WriteHeader("Müəllimə Görə Filtrlə");
+            Helper.WriteInfo("Müəllim adını daxil edin: ");
+            string teacher = Console.ReadLine();
+
+            var groups = _groupService.GetAllByTeacher(teacher);
+            if (groups.Count == 0)
+                Helper.WriteError($"'{teacher}' üçün qrup tapılmadı.");
+            else
+                groups.ForEach(i => Helper.WriteSuccess($"ID: {i.Id} | Ad: {i.Name} | Müəllim: {i.Teacher}"));
+
+            Console.ReadKey();
+            Console.Clear();
+        }
     }
 }

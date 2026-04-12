@@ -9,7 +9,9 @@ namespace ConsoleApp
         static void Main(string[] args)
         {
             Console.OutputEncoding = Encoding.UTF8;
+
             CourseGroupController groupController = new CourseGroupController();
+            StudentController studentController = new StudentController();
 
             string[] mainOptions = { "Qrup Əməliyyatları", "Tələbə Əməliyyatları", "Proqramdan Çıx" };
 
@@ -23,11 +25,10 @@ namespace ConsoleApp
                         ShowGroupMenu(groupController);
                         break;
                     case 1:
-                        Helper.WriteError("\nTələbə menyusu hələ hazır deyil!");
-                        Console.ReadKey();
+                        ShowStudentMenu(studentController);
                         break;
                     case 2:
-                        Helper.WriteSuccess("\nProqram bağlanır... Sağ olun!");
+                        Helper.WriteSuccess("Proqram bağlanır... Sağ olun!");
                         return;
                 }
             }
@@ -66,6 +67,35 @@ namespace ConsoleApp
             }
         }
 
+        static void ShowStudentMenu(StudentController controller)
+        {
+            string[] studentOptions = {
+                "Yeni Tələbə Yarat",
+                "Tələbələri Listələ",
+                "Tələbəni Yenilə",
+                "Tələbəni Sil",
+                "ID-yə görə axtarış",
+                "Ad/Soyada görə axtarış",
+                "Əsas Menyuya Qayıt"
+            };
+
+            while (true)
+            {
+                int selectedIndex = ShowMenu("TƏLƏBƏ MENYUSU", studentOptions);
+
+                switch (selectedIndex)
+                {
+                    case 0: controller.Create(); break;
+                    case 1: controller.GetAll(); break;
+                    case 2: controller.Update(); break;
+                    case 3: controller.Delete(); break;
+                    case 4: controller.GetById(); break;
+                    case 5: controller.SearchByNameOrSurname(); break;
+                    case 6: return;
+                }
+            }
+        }
+
         static int ShowMenu(string title, string[] options)
         {
             int selectedIndex = 0;
@@ -74,7 +104,7 @@ namespace ConsoleApp
             do
             {
                 Console.Clear();
-                Helper.WriteHeader("\n ___                                        _____               \n(  _`\\                                     (  _  )              \n| ( (_)   _    _   _  _ __   ___    __     | (_) | _ _    _ _   \n| |  _  /\'_`\\ ( ) ( )( \'__)/\',__) /\'__`\\   |  _  |( \'_`\\ ( \'_`\\ \n| (_( )( (_) )| (_) || |   \\__, \\(  ___/   | | | || (_) )| (_) )\n(____/\'`\\___/\'`\\___/\'(_)   (____/`\\____)   (_) (_)| ,__/\'| ,__/\'\n                                                  | |    | |    \n                                                  (_)    (_)    ");
+                Helper.WriteHeader("\n ___                                        _____                \n(  _`\\                                     (  _  )               \n| ( (_)   _    _   _  _ __   ___    __      | (_) | _ _    _ _   \n| |  _  /'_`\\ ( ) ( )( '__)/',__) /'__`\\   |  _  |( '_`\\ ( '_`\\ \n| (_( )( (_) )| (_) || |   \\__, \\(  ___/   | | | || (_) )| (_) )\n(____/'`\\___/'`\\___/'(_)   (____/`\\____)   (_) (_)| ,__/'| ,__/'\n                                                  | |     | |    \n                                                  (_)     (_)    ");
 
                 Helper.WriteHeader(title);
 
