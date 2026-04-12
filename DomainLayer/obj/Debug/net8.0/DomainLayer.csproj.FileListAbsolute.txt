@@ -22,3 +22,15 @@ C:\Users\Classtime.PC_6_213_7\Desktop\Console-Course-Application\DomainLayer\obj
 C:\Users\Classtime.PC_6_213_7\Desktop\Console-Course-Application\DomainLayer\obj\Debug\net8.0\refint\DomainLayer.dll
 C:\Users\Classtime.PC_6_213_7\Desktop\Console-Course-Application\DomainLayer\obj\Debug\net8.0\DomainLayer.pdb
 C:\Users\Classtime.PC_6_213_7\Desktop\Console-Course-Application\DomainLayer\obj\Debug\net8.0\ref\DomainLayer.dll
+C:\Users\rusla\Desktop\Console-Course-Application\DomainLayer\bin\Debug\net8.0\DomainLayer.deps.json
+C:\Users\rusla\Desktop\Console-Course-Application\DomainLayer\bin\Debug\net8.0\DomainLayer.dll
+C:\Users\rusla\Desktop\Console-Course-Application\DomainLayer\bin\Debug\net8.0\DomainLayer.pdb
+C:\Users\rusla\Desktop\Console-Course-Application\DomainLayer\obj\Debug\net8.0\DomainLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rusla\Desktop\Console-Course-Application\DomainLayer\obj\Debug\net8.0\DomainLayer.AssemblyInfoInputs.cache
+C:\Users\rusla\Desktop\Console-Course-Application\DomainLayer\obj\Debug\net8.0\DomainLayer.AssemblyInfo.cs
+C:\Users\rusla\Desktop\Console-Course-Application\DomainLayer\obj\Debug\net8.0\DomainLayer.csproj.CoreCompileInputs.cache
+C:\Users\rusla\Desktop\Console-Course-Application\DomainLayer\obj\Debug\net8.0\DomainLayer.sourcelink.json
+C:\Users\rusla\Desktop\Console-Course-Application\DomainLayer\obj\Debug\net8.0\DomainLayer.dll
+C:\Users\rusla\Desktop\Console-Course-Application\DomainLayer\obj\Debug\net8.0\refint\DomainLayer.dll
+C:\Users\rusla\Desktop\Console-Course-Application\DomainLayer\obj\Debug\net8.0\DomainLayer.pdb
+C:\Users\rusla\Desktop\Console-Course-Application\DomainLayer\obj\Debug\net8.0\ref\DomainLayer.dll
